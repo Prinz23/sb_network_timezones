@@ -123,6 +123,7 @@ ABW (AU):Australia/Sydney
 ACBN (US):US/Eastern
 ACN (US):US/Eastern
 ACTION MOVIES (AU):Australia/Sydney
+ADN:Europe/Paris
 ADS (AU):Australia/Sydney
 ADtv:Asia/Dubai
 AHC:US/Eastern
@@ -139,6 +140,7 @@ AMGTV (US):US/Eastern
 AMV (AU):Australia/Sydney
 ANIMAL PLANET (CA):Canada/Eastern
 ANIMAL PLANET (UK):Europe/London
+ANIPLUS:Asia/Seoul
 ANT1:Europe/Athens
 ANTENNA TV (US):US/Eastern
 AOL:US/Eastern
@@ -245,6 +247,7 @@ Al Shababiyah:Africa/Tripoli
 Al Sharqiya Television:Asia/Baghdad
 Al-Jamahiriya TV:Africa/Tripoli
 Al-Madina TV:Africa/Tripoli
+Al-Souriya TV:Asia/Damascus
 AlHayah:Africa/Cairo
 AlSharqiya:Asia/Baghdad
 Alalam TV:Asia/Tehran
@@ -288,9 +291,11 @@ Angel.com:US/Eastern
 Anhui TV:Asia/Shanghai
 Animal Planet:US/Eastern
 Animal Planet (AU):Australia/Sydney
+Animation Digital Network:Europe/Paris
 Animax:Asia/Tokyo
 Animax (DE):Europe/Berlin
 Animax (SG):Asia/Singapore
+Anime Digital Network:Europe/Paris
 Anime Hodai:Asia/Tokyo
 Anime Network:US/Eastern
 Anime OAV:Asia/Tokyo
@@ -318,6 +323,7 @@ Arte Creative:Europe/Paris
 Arte1:America/Sao_Paulo
 Arutz Hayeladim:Asia/Jerusalem
 Asahi Broadcasting Corporation:Asia/Tokyo
+Asahi Satellite Broadcasting Limited:Asia/Tokyo
 Asahi Television Broadcasting Corporation:Asia/Tokyo
 Associated Broadcasting Company (PH):Asia/Manila
 Astro Awani:Asia/Kuala_Lumpur
@@ -433,6 +439,7 @@ BRT2:Europe/Istanbul
 BRTN:Europe/Istanbul
 BRTN TV1:Europe/Brussels
 BRTN TV2:Europe/Brussels
+BS Asahi:Asia/Tokyo
 BS Fuji:Asia/Tokyo
 BS Fuji (JP):Asia/Tokyo
 BS Shochiku Tokyu:Asia/Tokyo
@@ -2289,6 +2296,7 @@ Neon TV:Pacific/Auckland
 Neox:Europe/Madrid
 Netflix:US/Eastern
 Netflix (UK):Europe/London
+Netflix Inc.:US/Eastern
 Network 10:Australia/Sydney
 Network 10 Australia:Australia/Sydney
 Network Ten:Australia/Sydney
@@ -4369,7 +4377,9 @@ ztv:Europe/Stockholm
 アベマ:Asia/Tokyo
 アベマティーヴィー:Asia/Tokyo
 エー・ティー・エックス:Asia/Tokyo
+テレビ愛知株式会社:Asia/Tokyo
 フールー:Asia/Tokyo
+メ～テレ:Asia/Tokyo
 中視:Asia/Taipei
 中视:Asia/Taipei
 千葉テレビジョン放送株式会社:Asia/Tokyo
@@ -4377,8 +4387,10 @@ ztv:Europe/Stockholm
 日テレ:Asia/Tokyo
 日本テレビ:Asia/Tokyo
 朝日放送株式会社:Asia/Tokyo
+東京メトロポリタンテレビジョン株式会社:Asia/Tokyo
 株式会社TBSテレビ:Asia/Tokyo
 株式会社テレビ朝日:Asia/Tokyo
+株式会社ビーエス朝日:Asia/Tokyo
 無綫電視翡翠台:Asia/Hong_Kong
 臺視:Asia/Taipei
 華視:Asia/Taipei
