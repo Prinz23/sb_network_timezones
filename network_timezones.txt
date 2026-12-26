@@ -279,6 +279,7 @@ Amazon Prime Video:US/Eastern
 Amedia AS:Europe/Oslo
 America One Television Network:US/Eastern
 American Broadcasting Company:US/Eastern
+American Heroes Channel:US/Eastern
 American Liberty (US):US/Eastern
 Amman TV:Asia/Amman
 América TV:America/Buenos_Aires
@@ -3333,7 +3334,9 @@ TV Pública:America/Buenos_Aires
 TV Rá Tim Bum:America/Sao_Paulo
 TV Saitama:Asia/Tokyo
 TV Saitama (JP):Asia/Tokyo
+TV Setouchi:Asia/Tokyo
 TV Setouchi (JP):Asia/Tokyo
+TV Setouchi Broadcasting Co., Ltd.:Asia/Tokyo
 TV Shop (UK):Europe/London
 TV Slovenija:Europe/Bratislava
 TV São Carlos:America/Buenos_Aires
@@ -4380,6 +4383,7 @@ ztv:Europe/Stockholm
 アベマ:Asia/Tokyo
 アベマティーヴィー:Asia/Tokyo
 エー・ティー・エックス:Asia/Tokyo
+テレビせとうち株式会社:Asia/Tokyo
 テレビ愛知株式会社:Asia/Tokyo
 テレ玉:Asia/Tokyo
 フールー:Asia/Tokyo
