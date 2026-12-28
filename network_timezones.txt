@@ -1462,6 +1462,7 @@ GTV:Asia/Taipei
 GTV (AU):Australia/Sydney
 GTV戲劇台:Asia/Taipei
 GWN7 (AU):Australia/Sydney
+GYAO:Asia/Tokyo
 GYAO!:Asia/Tokyo
 GZBN:Asia/Shanghai
 GagaOOLala:Asia/Taipei
@@ -1505,6 +1506,7 @@ Good Food (UK):Europe/London
 Gospel Channel (UK):Europe/London
 Gospel Music Channel:US/Eastern
 Great American Country:US/Eastern
+Great American Family:US/Eastern
 Great Courses:US/Eastern
 Greatest Hits (UK):Europe/London
 Grupo Televisa:America/Mexico_City
@@ -4398,6 +4400,7 @@ ztv:Europe/Stockholm
 朝日放送株式会社:Asia/Tokyo
 東京メトロポリタンテレビジョン株式会社:Asia/Tokyo
 株式会社BS-TBS:Asia/Tokyo
+株式会社GYAO:Asia/Tokyo
 株式会社TBSテレビ:Asia/Tokyo
 株式会社テレビ朝日:Asia/Tokyo
 株式会社テレビ神奈川:Asia/Tokyo
