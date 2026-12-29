@@ -450,6 +450,7 @@ BS-i (JP):Asia/Tokyo
 BS11:Asia/Tokyo
 BS12:Asia/Tokyo
 BS12 TwellV:Asia/Tokyo
+BSN:Asia/Tokyo
 BT Sport 1 (UK):Europe/London
 BT Sport 2 (UK):Europe/London
 BTQ (AU):Australia/Sydney
@@ -525,6 +526,7 @@ Bravo!:Canada/Eastern
 Brit Asia TV (UK):Europe/London
 BritBox:Europe/London
 British Eurosport 2:Europe/London
+Broadcasting System of Niigata Inc.:Asia/Tokyo
 BrutX:Europe/Paris
 Bubble Hits:Europe/Dublin
 Business News Network (CA):Canada/Eastern
@@ -556,6 +558,8 @@ CBC Newsworld:Canada/Eastern
 CBC Sofra:Africa/Cairo
 CBC TV:Canada/Eastern
 CBC Television:Canada/Eastern
+CBC Television (Japan):Asia/Tokyo
+CBC Television Co., Ltd.:Asia/Tokyo
 CBCnews network (CA):Canada/Eastern
 CBN (AU):Australia/Sydney
 CBS:US/Eastern
@@ -1518,6 +1522,7 @@ Gusto:Canada/Eastern
 H2:US/Eastern
 H2 (CA):Canada/Eastern
 H2 (UK):Europe/London
+HBC:Asia/Tokyo
 HBO:US/Eastern
 HBO Asia:Asia/Singapore
 HBO Brazil:America/Sao_Paulo
@@ -1594,6 +1599,8 @@ History International:US/Eastern
 History Television:Canada/Eastern
 History en Español (US):US/Eastern
 Hoichoi:Asia/Kolkata
+Hokkaido Broadcasting Co.:Asia/Tokyo
+Hokkaido Broadcasting Co., Ltd.:Asia/Tokyo
 Hokkaido Television Broadcasting:Asia/Tokyo
 Holiday & Cruise (UK):Europe/London
 Home & Garden Television:US/Eastern
@@ -2629,6 +2636,8 @@ ROOT SPORTS UTAH (US):US/Eastern
 RPC Canal 4 (PA):America/Panama
 RPN (PH):Asia/Manila
 RSC (US):US/Eastern
+RSK:Asia/Tokyo
+RSK Sanyo Broadcasting Co., Ltd.:Asia/Tokyo
 RT:Europe/Kaliningrad
 RT (UK):Europe/London
 RT America (US):US/Eastern
@@ -2803,6 +2812,7 @@ SAS (AU):Australia/Sydney
 SAT.1:Europe/Berlin
 SBS:Asia/Seoul
 SBS (AU):Australia/Sydney
+SBS (Japan):Asia/Tokyo
 SBS (KR):Asia/Seoul
 SBS 6:Europe/Amsterdam
 SBS Multi-cultural Television:Australia/Sydney
@@ -2953,6 +2963,7 @@ Shanghai Television:Asia/Taipei
 Sheffield Live! (UK):Europe/London
 Shenzhen TV:Asia/Shanghai
 Shepherd's Chapel Network (US):US/Eastern
+Shizuoka Broadcasting System Co., Ltd.:Asia/Tokyo
 Shopping Channel (CA):Canada/Eastern
 Shout! Factory (USA):US/Eastern
 Show TV:Europe/Istanbul
@@ -3175,6 +3186,7 @@ Séries+:Canada/Eastern
 Sýn:Iceland
 T7:CET
 TBC:Asia/Seoul
+TBC Sendai:Asia/Tokyo
 TBD:US/Eastern
 TBN (Trinity Broadcasting Network):US/Eastern
 TBN Enlace (US):US/Eastern
@@ -3607,6 +3619,7 @@ Tiny Pop (UK):Europe/London
 Tipik:Europe/Brussels
 Toei Channel:Asia/Tokyo
 Toggle:Asia/Singapore
+Tohoku Broadcasting Co., Ltd.:Asia/Tokyo
 Tokai TV:Asia/Tokyo
 Tokai TV (JP):Asia/Tokyo
 Tokyo Broadcasting System:Asia/Tokyo
@@ -3645,6 +3658,8 @@ True4U:Asia/Bangkok
 TrueID:Asia/Bangkok
 TrueVisions:Asia/Bangkok
 Tubi:US/Eastern
+Tulip Television:Asia/Tokyo
+Tulip-TV Inc.:Asia/Tokyo
 Turkish:Europe/Istanbul
 Turner Broadcasting System:US/Eastern
 Turner Network Television:US/Eastern
